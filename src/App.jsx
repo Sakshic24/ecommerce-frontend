@@ -32,7 +32,7 @@ function App() {
         <Route path="" element={<Layout />}>
           <Route path="/" element={<HomePage />} />
           <Route
-            path="https://sparshj94.github.io/ecommerce_frontend/"
+            // path="https://sparshj94.github.io/ecommerce_frontend/"
             element={<HomePage />}
           />
           <Route path="/login" element={<LoginPage />} />

@@ -8,7 +8,7 @@ const CreateCategory = () => {
     e.preventDefault();
     try {
       const res = await axios.post(
-        "https://ecomm-backend-2qt2.onrender.com/api/v1/category/create-category",
+        "http://localhost:5000/api/v1/category/create-category",
         {
           name,
         }

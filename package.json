@@ -1,10 +1,9 @@
 {
   "name": "client",
-  "proxy": "http://localhost:3000",
+  "proxy": "http://localhost:5000",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://sparshj94.github.io/ecommerce_frontend/",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",

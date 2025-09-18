@@ -5,7 +5,7 @@ const CategoryNavigation = () => {
   const [categories, setCategories] = useState(null);
   const getCategory = async () => {
     const data = await axios.get(
-      "https://ecomm-backend-2qt2.onrender.com/api/v1/category/allCategories"
+      "http://localhost:5000/api/v1/category/allCategories"
     );
     // console.log(data.data.data.categories);
     setCategories(data.data.data.categories);

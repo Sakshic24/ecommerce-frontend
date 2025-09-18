@@ -13,7 +13,7 @@ const Login = () => {
     e.preventDefault();
     try {
       const response = await axios.post(
-        "https://ecomm-backend-2qt2.onrender.com/api/v1/users/login",
+        "http://localhost:5000/api/v1/users/login",
         {
           email,
           password,

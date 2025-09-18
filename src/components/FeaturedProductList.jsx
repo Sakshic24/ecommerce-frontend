@@ -4,7 +4,7 @@ const FeaturedProductList = () => {
   const [product, setProduct] = useState();
   const getAllProduct = async () => {
     const data = await axios.get(
-      "https://ecomm-backend-2qt2.onrender.com/api/v1/products/get-all-product"
+      "http://localhost:5000/api/v1/products/get-all-product"
     );
     setProduct(data.data.data.products);
     // console.log(data.data.data.products);

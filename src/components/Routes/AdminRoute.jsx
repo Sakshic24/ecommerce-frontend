@@ -11,7 +11,7 @@ export default function AdminRoute() {
   useEffect(() => {
     const authCheck = async () => {
       const res = await axios.get(
-        "https://ecomm-backend-2qt2.onrender.com/api/v1/users/admin-auth"
+        "http://localhost:5000/api/v1/users/admin-auth"
       );
       // console.log(res.data.ok);
 

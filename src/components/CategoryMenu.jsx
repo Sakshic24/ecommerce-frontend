@@ -8,7 +8,7 @@ const CategoryMenu = () => {
   const getCategory = async () => {
     try {
       const res = await axios.get(
-        "https://ecomm-backend-2qt2.onrender.com/api/v1/category/allCategories"
+        "http://localhost:5000/api/v1/category/allCategories"
       );
       const people = res.data.data.categories;
       setPeople(people);

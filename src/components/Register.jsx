@@ -17,7 +17,7 @@ const Register = () => {
     e.preventDefault();
     try {
       const response = await axios.post(
-        "https://ecomm-backend-2qt2.onrender.com/api/v1/users/register",
+        "http://localhost:5000/api/v1/users/register",
         {
           name,
           email,

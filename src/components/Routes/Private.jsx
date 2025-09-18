@@ -11,7 +11,7 @@ export default function PrivateRoute() {
   useEffect(() => {
     const authCheck = async () => {
       const res = await axios.get(
-        "https://ecomm-backend-2qt2.onrender.com/api/v1/users/user-auth"
+        "http://localhost:5000/api/v1/users/user-auth"
       );
       console.log(res.data.ok);
 

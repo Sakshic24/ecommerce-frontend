@@ -14,7 +14,7 @@ const WomensCategoryPage = () => {
   const getProducts = async () => {
     try {
       const response = await axios.get(
-        `https://ecomm-backend-2qt2.onrender.com/api/v1/products/get-product/${pid}`
+        `http://localhost:5000/api/v1/products/get-product/${pid}`
       );
       setProduct(response.data.data.products);
     } catch (error) {

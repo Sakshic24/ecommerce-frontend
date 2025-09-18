@@ -18,7 +18,7 @@ const ProductDetail = () => {
   const getSingleProduct = async () => {
     try {
       const data = await axios.get(
-        `https://ecomm-backend-2qt2.onrender.com/api/v1/products/single-product/${slug}`
+        `http://localhost:5000/api/v1/products/single-product/${slug}`
       );
       setProduct(data.data.data.product);
       // console.log(data.data.data.product);

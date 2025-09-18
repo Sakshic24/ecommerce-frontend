@@ -10,7 +10,7 @@ const MensCategoryPage = () => {
   const [product, setProduct] = useState();
   const getProducts = async () => {
     const data = await axios.get(
-      `https://ecomm-backend-2qt2.onrender.com/api/v1/products/get-product/${pid}`
+      `http://localhost:5000/api/v1/products/get-product/${pid}`
     );
     // console.log(data.data.data.products);
     setProduct(data?.data?.data?.products);

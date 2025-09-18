@@ -12,7 +12,7 @@ const Products = () => {
   const getAllProducts = async () => {
     try {
       const { data } = await axios.get(
-        "https://ecomm-backend-2qt2.onrender.com/api/v1/products/get-product"
+        "http://localhost:5000/api/v1/products/get-product"
       );
       setProducts(data.data.products);
       // console.log(data.data.products);

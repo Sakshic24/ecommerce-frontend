@@ -19,12 +19,13 @@ const CheckOutPage = () => {
   };
 
   async function checkoutHandler() {
+    console.log("Checkout clicked")
     try {
       // const keyData = await axios.get(
       //   "http://localhost:3000/api/v1/payment/getkey"
       // );
       const data = await axios.post(
-        "https://ecomm-backend-2qt2.onrender.com/api/v1/payment/checkout",
+        "http://localhost:5000/api/v1/payment/checkout",
         {
           amount: totalPrice(),
         }
@@ -36,7 +37,7 @@ const CheckOutPage = () => {
       // console.log(key);
 
       const options = {
-        key: "rzp_test_f3pOhdGCXfpgvk", // Enter the Key ID generated from the Dashboard
+        key: "rzp_test_RJ33Rb5fPJAvbo", // Enter the Key ID generated from the Dashboard
         amount: order.amount, // Amount is in currency subunits. Default currency is INR. Hence, 50000 refers to 50000 paise
         currency: "INR",
         name: "Sparsh Jain",
@@ -44,7 +45,7 @@ const CheckOutPage = () => {
 
         order_id: order.id, //This is a sample Order ID. Pass the `id` obtained in the   response of Step 1
         callback_url:
-          "https://ecomm-backend-2qt2.onrender.com/api/v1/payment/paymentVerification",
+          "http://localhost:5000/api/v1/payment/paymentVerification",
         prefill: {
           name: "Gaurav Kumar",
           email: "gaurav.kumar@example.com",
