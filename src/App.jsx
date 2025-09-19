@@ -1,4 +1,4 @@
-import React from "react";
+import React , { useEffect }from "react";
 import Layout from "./pages/Layout";
 import HomePage from "./pages/HomePage";
 import "./index.css";
@@ -20,10 +20,26 @@ import CreateProduct from "./pages/admin/CreateProduct";
 import Products from "./pages/admin/Products";
 import { useAuth } from "./context/AuthContextProvider";
 import ErrorPage from "./pages/ErrorPage";
+import axios from "axios";
+
 function App() {
+    const API = import.meta.env.VITE_API_URL;
+
   const { auth } = useAuth();
   const role = auth?.user?.role;
   const isLogin = auth?.token;
+  useEffect(() => {
+    // axios.get(`${API}/category/allCategories`)
+    axios.get(`${import.meta.env.VITE_API_URL}/category/allCategories`)
+
+      .then(response => {
+        console.log(response.data); // handle data here
+      })
+      .catch(error => {
+        console.error(error); // handle error here
+      });
+  }, [API]);
+  
   // console.log(auth);
   // console.log(auth?.token);
   return (
